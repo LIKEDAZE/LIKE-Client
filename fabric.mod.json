@@ -1,22 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "likeclient",
+  "id": "basesensor",
   "version": "${version}",
-  "name": "LIKE Client",
-  "description": "Lunar-style HUD (FPS, CPS, ping, coords, keystrokes, armor, potions) plus fly, fullbright, block finder and auto-tool for singleplayer and your own servers.",
-  "authors": [
-    "you"
-  ],
+  "name": "Base Sensor",
+  "description": "A handheld scanner that detects nearby bases using light and sound signatures.",
+  "authors": ["You"],
   "license": "MIT",
-  "environment": "client",
-  "entrypoints": {
-    "client": [
-      "dev.like.client.LikeClient"
-    ]
-  },
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.basesensor.BaseSensorMod"] },
   "depends": {
-    "fabricloader": ">=0.18.0",
-    "minecraft": "~1.21.11",
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
     "java": ">=21",
     "fabric-api": "*"
   }
