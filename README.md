@@ -1,16 +1,22 @@
 # LIKE Client (Fabric 1.21.11)
 
-A client-side utility mod for singleplayer and servers you own.
+A Lunar-style HUD client with extra utilities for singleplayer and servers you own.
+
+## HUD (works on any server)
+FPS, CPS, ping, coordinates, direction, keystrokes, armor and potion timers.
+Press **H** in game (or click **LIKE HUD Editor** on the title screen) to drag pieces around and turn them on or off.
 
 ## Keys
 | Key | What it does |
 |---|---|
-| Right Shift | Menu: toggle everything, choose blocks |
+| H | HUD editor (drag and toggle HUD pieces) |
+| Right Shift | Menu: toggle utilities, choose blocks |
 | F | Fly |
 | B | Fullbright |
 | X | Block finder on/off (nearest of each chosen block, with distance and coords) |
 | N | Look at a block and press N to add it to the block finder (press again to remove it) |
 | (menu) | Auto tool: switches to your fastest hotbar tool when you mine |
+| (menu) | Tracers: lines from your crosshair to every block the finder spots (needs Block Finder on, first person) |
 
 Change keys in Options > Controls > Key Binds.
 

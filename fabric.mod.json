@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "likeclient",
+  "version": "${version}",
+  "name": "LIKE Client",
+  "description": "Lunar-style HUD (FPS, CPS, ping, coords, keystrokes, armor, potions) plus fly, fullbright, block finder and auto-tool for singleplayer and your own servers.",
+  "authors": [
+    "you"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.like.client.LikeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
