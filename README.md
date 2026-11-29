@@ -15,7 +15,7 @@ A handheld scanner that detects nearby bases using light and sound signatures.
 The jar is attached to a GitHub Release automatically.
 
 ## Build locally
-Needs Java 21 and Gradle 8.8+:  `gradle build`  -> `build/libs/`
+Needs Java 21 and Gradle 8.10+:  `gradle build`  -> `build/libs/`
 
 ## Use in game
 Craft (shaped):   . G .

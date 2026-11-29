@@ -1,8 +1,14 @@
-name: Build LIKE Client
+name: Build mod
 
 on:
   push:
+    branches: [main, master]
+    tags: ['v*']
+  pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -15,9 +21,10 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      # Installs Gradle directly, so no gradle wrapper files are needed in the repo.
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "9.2.1"
+          gradle-version: 8.10.2
 
       - name: Build
         run: gradle build --no-daemon
@@ -25,7 +32,15 @@ jobs:
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
-          name: like-client
+          name: basesensor-jar
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
+
+      # Pushing a tag like v1.0.0 publishes a GitHub Release with the jar attached.
+      - name: Create release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/libs/*.jar
