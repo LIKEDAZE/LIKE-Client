@@ -1,0 +1,7 @@
+{
+  "key.likeclient.menu": "LIKE Client: Open menu",
+  "key.likeclient.fly": "LIKE Client: Toggle fly",
+  "key.likeclient.bright": "LIKE Client: Toggle fullbright",
+  "key.likeclient.scan": "LIKE Client: Toggle block finder",
+  "key.likeclient.mark": "LIKE Client: Add/remove looked-at block"
+}

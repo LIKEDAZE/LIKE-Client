@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "likeclient",
+  "version": "${version}",
+  "name": "LIKE Client",
+  "description": "Fly, fullbright, block finder (pick your own blocks) and auto-tool. Only works in singleplayer or on servers listed in config/likeclient.properties.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.like.client.LikeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
